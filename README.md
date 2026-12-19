@@ -1,6 +1,5 @@
 # Unitree Go2 perception and control
 
-Cleaned-up code from two Unitree Go2 quadruped practicals:
 
 1. **ArUco marker following** — three-axis PID control of forward, lateral
    and yaw motion from a marker pose.
