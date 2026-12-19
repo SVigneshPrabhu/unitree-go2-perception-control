@@ -8,9 +8,8 @@
    tracking through short occlusions.
 
 The original work was done in tutorial notebooks. This repository keeps the
-implemented controller and tracking logic, removes the tutorial prompts and
-step-by-step comments, and separates the hardware adapters from the tested
-core. It is not presented as code written entirely from scratch: the ROS 2
+implemented controller and tracking logic and separates the hardware adapters from the tested
+core. Also, It not presented as code written entirely from scratch: the ROS 2
 and camera scaffolding came from the practical setup.
 
 ## Layout
