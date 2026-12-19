@@ -1,5 +1,7 @@
 # Unitree Go2 perception and control
 
+![Vignesh with the Unitree Go2 and RealSense camera in the lab](docs/go2-lab.svg)
+
 ![Kalman tracking through a detection dropout](docs/tracking-demo.svg)
 
 **In one line:** a Unitree Go2 quadruped follows an ArUco marker with
