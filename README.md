@@ -1,5 +1,19 @@
 # Unitree Go2 perception and control
 
+![Kalman tracking through a detection dropout](docs/tracking-demo.svg)
+
+**In one line:** a Unitree Go2 quadruped follows an ArUco marker with
+three-axis PID control, and tracks a person with YOLOv8 + RealSense depth +
+a Kalman filter that coasts through occlusions.
+
+| Evidence | Result |
+|---|---|
+| Automated tests | 10 passing (PID, depth estimation, Kalman tracking) |
+| Synthetic occlusion demo | 12 missed frames, centre RMSE 4.06 px |
+| Depth tracking | mean absolute error 0.009 m on the synthetic sequence |
+| Hardware | Go2 / RealSense practical code, cleaned into adapters + tested core |
+
+Cleaned-up code from two Unitree Go2 quadruped practicals:
 
 1. **ArUco marker following** — three-axis PID control of forward, lateral
    and yaw motion from a marker pose.
@@ -8,8 +22,9 @@
    tracking through short occlusions.
 
 The original work was done in tutorial notebooks. This repository keeps the
-implemented controller and tracking logic and separates the hardware adapters from the tested
-core. Also, It not presented as code written entirely from scratch: the ROS 2
+implemented controller and tracking logic, removes the tutorial prompts and
+step-by-step comments, and separates the hardware adapters from the tested
+core. It is not presented as code written entirely from scratch: the ROS 2
 and camera scaffolding came from the practical setup.
 
 ## Layout
